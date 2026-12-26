@@ -3,7 +3,7 @@ module github.com/suzuki-shunsuke/mkghtag
 go 1.27.5
 
 require (
-	github.com/google/go-github/v93 v93.0.0
+	github.com/google/go-github/v94 v94.0.0
 	github.com/suzuki-shunsuke/go-ci-env/v3 v3.3.0
 	github.com/suzuki-shunsuke/slog-error v0.2.2
 	github.com/suzuki-shunsuke/slog-util v0.2.2
